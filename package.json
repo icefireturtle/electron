@@ -1,0 +1,24 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "description": "Hello World!",
+  "homepage": "https://github.com/icefireturtle/electron#readme",
+  "bugs": {
+    "url": "https://github.com/icefireturtle/electron/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/icefireturtle/electron.git"
+  },
+  "license": "MIT",
+  "author": "JH",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^41.2.1"
+  }
+}
